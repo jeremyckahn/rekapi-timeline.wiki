@@ -1,0 +1,1 @@
+* Move keyframe detail pane to the left
